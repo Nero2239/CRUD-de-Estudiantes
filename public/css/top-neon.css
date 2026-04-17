@@ -1,0 +1,347 @@
+/* PALETA TWENTY ONE PILOTS AESTHETIC NEON */
+:root {
+    --color-primary: #ffaa00;
+    --color-secondary: #ff0055;
+    --color-accent: #00ff64;
+    --color-bg-dark: #0a0a0a;
+    --color-bg-darker: #1a0a2e;
+    --color-text: #ffaa00;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap');
+
+/* ANIMACIONES */
+@keyframes neon-glow {
+    0%, 100% { 
+        text-shadow: 0 0 10px #ffaa00, 0 0 20px #ffaa00;
+        box-shadow: 0 0 10px #ffaa00, 0 0 20px #ffaa00;
+    }
+    50% { 
+        text-shadow: 0 0 20px #ffaa00, 0 0 40px #ffaa00;
+        box-shadow: 0 0 20px #ffaa00, 0 0 40px #ffaa00;
+    }
+}
+
+@keyframes pulse-soft {
+    0%, 100% { box-shadow: 0 0 10px rgba(255, 170, 0, 0.5); }
+    50% { box-shadow: 0 0 20px rgba(255, 170, 0, 0.8); }
+}
+
+@keyframes slide-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* BODY */
+body {
+    font-family: 'JetBrains Mono', 'Courier New', monospace !important;
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a0a2e 100%) !important;
+    min-height: 100vh;
+    color: #ffaa00 !important;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(10, 10, 10, 0.95) !important;
+    border-bottom: 2px solid #ffaa00 !important;
+    box-shadow: 0 8px 32px rgba(255, 170, 0, 0.15) !important;
+    backdrop-filter: blur(10px);
+    padding: 1.2rem !important;
+    animation: slide-in 0.6s ease-out;
+}
+
+.navbar-brand {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    color: #ffaa00 !important;
+    text-shadow: 0 0 15px #ffaa00 !important;
+    letter-spacing: 2px !important;
+    animation: neon-glow 3s ease-in-out infinite;
+    text-transform: uppercase !important;
+}
+
+.nav-link {
+    color: #ffaa00 !important;
+    text-decoration: none !important;
+    padding: 10px 18px !important;
+    transition: all 0.3s ease !important;
+    border: 1.5px solid #ffaa00 !important;
+    letter-spacing: 1px !important;
+    font-weight: 600 !important;
+    background: transparent !important;
+    margin: 0 8px !important;
+    text-transform: uppercase !important;
+    font-size: 0.9rem !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-link:hover {
+    border-color: #ff0055 !important;
+    text-shadow: 0 0 15px #ffaa00 !important;
+    box-shadow: 0 0 15px rgba(255, 170, 0, 0.4) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 20px;
+}
+
+h1, h2, h3 {
+    color: #ffaa00 !important;
+    text-shadow: 0 0 10px #ffaa00 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1.5px !important;
+    font-weight: 700 !important;
+}
+
+/* BOTONES */
+.btn {
+    padding: 10px 20px !important;
+    font-weight: 600 !important;
+    border: 1.5px solid #ffaa00 !important;
+    background: transparent !important;
+    color: #ffaa00 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    cursor: pointer !important;
+    transition: all 0.3s ease !important;
+    position: relative;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 0.9rem !important;
+}
+
+.btn:hover {
+    box-shadow: 0 0 20px rgba(255, 170, 0, 0.6) !important;
+    transform: translateY(-2px) !important;
+    background: rgba(255, 170, 0, 0.1) !important;
+}
+
+.btn-primary {
+    border-color: #ffaa00 !important;
+    color: #ffaa00 !important;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 20px rgba(255, 170, 0, 0.8) !important;
+}
+
+.btn-danger {
+    border-color: #ff0055 !important;
+    color: #ff0055 !important;
+}
+
+.btn-danger:hover {
+    box-shadow: 0 0 20px rgba(255, 0, 85, 0.8) !important;
+}
+
+.btn-success {
+    border-color: #00ff64 !important;
+    color: #00ff64 !important;
+}
+
+.btn-success:hover {
+    box-shadow: 0 0 20px rgba(0, 255, 100, 0.8) !important;
+}
+
+/* INPUTS */
+input, textarea, select {
+    background: rgba(26, 10, 46, 0.7) !important;
+    border: 1.5px solid #ffaa00 !important;
+    color: #ffaa00 !important;
+    padding: 10px !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    transition: all 0.3s ease !important;
+    border-radius: 4px !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none !important;
+    border-color: #ff0055 !important;
+    box-shadow: 0 0 20px rgba(255, 0, 85, 0.5) !important;
+    background: rgba(26, 10, 46, 0.9) !important;
+}
+
+label {
+    color: #ffaa00 !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    font-size: 0.95rem !important;
+}
+
+/* TABLAS */
+table {
+    border-collapse: collapse !important;
+    width: 100%;
+    margin: 1.5rem 0;
+}
+
+th {
+    background: transparent !important;
+    border-bottom: 2px solid #ffaa00 !important;
+    color: #ffaa00 !important;
+    padding: 15px !important;
+    text-align: left;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    font-weight: 700 !important;
+}
+
+td {
+    border-bottom: 1px solid rgba(255, 170, 0, 0.3) !important;
+    padding: 12px 15px !important;
+    color: #ffaa00 !important;
+}
+
+tr:hover {
+    background: rgba(255, 170, 0, 0.05) !important;
+    box-shadow: inset 3px 0 0 #ffaa00 !important;
+}
+
+/* CARDS */
+.card {
+    background: rgba(26, 10, 46, 0.6) !important;
+    border: 1.5px solid #ffaa00 !important;
+    padding: 20px !important;
+    border-radius: 6px !important;
+    animation: pulse-soft 3s ease-in-out infinite;
+    margin: 1rem 0;
+}
+
+.card-title {
+    color: #ffaa00 !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+}
+
+/* BADGES */
+.badge {
+    padding: 5px 12px !important;
+    border-radius: 3px !important;
+    text-transform: uppercase !important;
+    font-weight: 600 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.5px !important;
+}
+
+.badge-primary {
+    background: rgba(255, 170, 0, 0.3) !important;
+    color: #ffaa00 !important;
+    border: 1px solid #ffaa00 !important;
+}
+
+.badge-danger {
+    background: rgba(255, 0, 85, 0.3) !important;
+    color: #ff0055 !important;
+    border: 1px solid #ff0055 !important;
+}
+
+.badge-success {
+    background: rgba(0, 255, 100, 0.3) !important;
+    color: #00ff64 !important;
+    border: 1px solid #00ff64 !important;
+}
+
+/* ALERTAS */
+.alert {
+    padding: 15px !important;
+    border-left: 4px solid;
+    border-radius: 4px !important;
+    margin: 1rem 0 !important;
+    animation: slide-in 0.3s ease-out;
+}
+
+.alert-success {
+    background: rgba(0, 255, 100, 0.1) !important;
+    border-left-color: #00ff64 !important;
+    color: #00ff64 !important;
+}
+
+.alert-danger {
+    background: rgba(255, 0, 85, 0.1) !important;
+    border-left-color: #ff0055 !important;
+    color: #ff0055 !important;
+}
+
+.alert-info {
+    background: rgba(255, 170, 0, 0.1) !important;
+    border-left-color: #ffaa00 !important;
+    color: #ffaa00 !important;
+}
+
+/* LINKS */
+a {
+    color: #ffaa00 !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #ff0055 !important;
+    text-shadow: 0 0 10px #ffaa00 !important;
+}
+
+/* FOOTER */
+footer {
+    background: rgba(10, 10, 10, 0.95) !important;
+    border-top: 2px solid #ffaa00 !important;
+    color: #ffaa00 !important;
+    text-align: center;
+    padding: 2rem !important;
+    margin-top: 3rem;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(10, 10, 10, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffaa00;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff0055;
+}
+
+/* UTILITY CLASSES */
+.text-primary {
+    color: #ffaa00 !important;
+}
+
+.text-danger {
+    color: #ff0055 !important;
+}
+
+.text-success {
+    color: #00ff64 !important;
+}
+
+.border-primary {
+    border-color: #ffaa00 !important;
+}
+
+.bg-dark {
+    background: rgba(10, 10, 10, 0.8) !important;
+}
+
+.shadow-neon {
+    box-shadow: 0 0 20px rgba(255, 170, 0, 0.4) !important;
+}
