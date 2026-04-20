@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CRUD de Estudiantes - Cyberwave</title>
+    <title>CRUD de Estudiantes</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         * {
@@ -229,7 +229,7 @@
         <div class="hero-content">
             <div class="text-center">
                 <p class="subtitle">GG BOYS</p>
-                <h1 class="title">PLATANO 🍌 WEB</h1>
+                <h1 class="title">Crud Estudiantes</h1>
                 <p class="text-slate-400 mb-12 tracking-widest text-xs uppercase">Academy Database Management System</p>
 
                 <div class="grid-section">
